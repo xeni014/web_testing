@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyFile Hub — Personal Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="brand">
+        <div class="logo-badge">☁</div>
+        <div>
+            <div class="logo">MyFile Hub</div>
+            <div class="tagline">Cross-Device File Vault</div>
+        </div>
+    </div>
+
+    <div class="header-actions">
+        <button type="button" id="themeToggle" class="theme-btn" aria-label="Toggle dark and light mode">
+            ☀️ Light Mode
+        </button>
+        <div class="profile">● My Drive</div>
+    </div>
+</header>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h3>MY LIBRARY</h3>
+
+        <a href="#all" class="nav-filter active" data-category="all">▦ All Files</a>
+        <a href="#pdf" class="nav-filter" data-category="pdf">📕 PDF Files</a>
+        <a href="#documents" class="nav-filter" data-category="documents">📄 Documents</a>
+        <a href="#images" class="nav-filter" data-category="images">🖼 Images</a>
+        <a href="#videos" class="nav-filter" data-category="videos">🎬 Videos</a>
+        <a href="#music" class="nav-filter" data-category="music">🎵 Music</a>
+    </aside>
+
+    <main class="main">
+
+        <section class="welcome">
+            <span class="eyebrow">PERSONAL CLOUD SHELF</span>
+            <h1>My Files</h1>
+            <p>Open or download your uploaded files cleanly from Chrome on any device.</p>
+        </section>
+
+        <div class="search-box">
+            <span class="search-icon">⌕</span>
+            <input
+                type="search"
+                placeholder="Search by file name, extension, or type (e.g. Minecraft, PDF, MP4)..."
+                id="searchInput"
+                autocomplete="off">
+            <button type="button" id="clearSearch" class="clear-btn" title="Clear search" hidden>✕</button>
+        </div>
+
+        <section class="categories" id="all">
+            <button type="button" class="category active" data-category="all">
+                <span>▦</span>
+                <p>All Files</p>
+            </button>
+
+            <button type="button" class="category" data-category="pdf">
+                <span>📕</span>
+                <p>PDF Files</p>
+            </button>
+
+            <button type="button" class="category" data-category="documents">
+                <span>📄</span>
+                <p>Documents</p>
+            </button>
+
+            <button type="button" class="category" data-category="images">
+                <span>🖼</span>
+                <p>Images</p>
+            </button>
+
+            <button type="button" class="category" data-category="videos">
+                <span>🎬</span>
+                <p>Videos</p>
+            </button>
+
+            <button type="button" class="category" data-category="music">
+                <span>🎵</span>
+                <p>Music</p>
+            </button>
+        </section>
+
+        <section class="file-section">
+            <div class="section-header">
+                <h2 id="sectionTitle">My Uploaded Files</h2>
+                <span id="fileCount" class="file-count">0 files</span>
+            </div>
+
+            <div class="file-grid" id="fileGrid"></div>
+
+            <p id="emptyState" class="empty-state" hidden>
+                No matching files found. Try another keyword or switch categories.
+            </p>
+        </section>
+
+        <footer>
+            <strong>MyFile Hub © 2026</strong>
+            <p>Your personal files, organized across devices.</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
